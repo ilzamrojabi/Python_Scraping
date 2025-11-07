@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechBlog - Artikel Teknologi Terkini</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+
+        .gradient-bg {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+
+        .card-hover {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+
+        .article-image {
+            height: 200px;
+            object-fit: cover;
+            width: 100%;
+        }
+
+        .category-badge {
+            display: inline-block;
+            padding: 0.25rem 0.75rem;
+            border-radius: 9999px;
+            font-size: 0.75rem;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Header -->
+    <header class="gradient-bg text-white shadow-lg">
+        <div class="container mx-auto px-4 py-4">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="flex items-center mb-4 md:mb-0">
+                    <i class="fas fa-blog text-2xl mr-3"></i>
+                    <div>
+                        <h1 class="text-2xl font-bold">TechBlog</h1>
+                        <p class="text-sm text-blue-200">Artikel Teknologi Terkini</p>
+                    </div>
+                </div>
+
+                <nav class="w-full md:w-auto">
+                    <ul class="flex flex-wrap justify-center space-x-2 md:space-x-6">
+                        <li><a href="#" class="block py-2 px-3 rounded-lg bg-white bg-opacity-20 font-medium">Beranda</a></li>
+                        <li><a href="#" class="block py-2 px-3 rounded-lg hover:bg-white hover:bg-opacity-20 transition-colors">AI</a></li>
+                        <li><a href="#" class="block py-2 px-3 rounded-lg hover:bg-white hover:bg-opacity-20 transition-colors">Web Dev</a></li>
+                        <li><a href="#" class="block py-2 px-3 rounded-lg hover:bg-white hover:bg-opacity-20 transition-colors">Cybersecurity</a></li>
+                        <li><a href="#" class="block py-2 px-3 rounded-lg hover:bg-white hover:bg-opacity-20 transition-colors">Gadget</a></li>
+                        <li><a href="#" class="block py-2 px-3 rounded-lg hover:bg-white hover:bg-opacity-20 transition-colors">Blockchain</a></li>
+                    </ul>
+                </nav>
+
+                <div class="mt-4 md:mt-0 w-full md:w-auto">
+                    <div class="relative">
+                        <input type="text" placeholder="Cari artikel..." class="w-full md:w-64 py-2 pl-10 pr-4 rounded-lg text-gray-800 focus:outline-none focus:ring-2 focus:ring-purple-300">
+                        <i class="fas fa-search absolute left-3 top-3 text-gray-400"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-4 py-8">
+        <div class="flex flex-col lg:flex-row gap-8">
+            <!-- Articles Section -->
+            <div class="lg:w-2/3">
+                <!-- Featured Article -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden mb-8 card-hover">
+                    <div class="md:flex">
+                        <div class="md:w-1/2">
+                            <img src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
+                                 alt="Robot AI" class="h-64 md:h-full w-full object-cover">
+                        </div>
+                        <div class="md:w-1/2 p-6">
+                            <span class="category-badge bg-purple-100 text-purple-800">Kecerdasan Buatan</span>
+                            <a href="index2.html"><h2 class="text-2xl font-bold my-3 text-gray-800">Revolusi AI: Bagaimana Kecerdasan Buatan Mengubah Industri Kesehatan</h2></a>
+                            <p class="text-gray-600 mb-4">Teknologi AI telah mengubah cara diagnosis penyakit dengan akurasi mencapai 95%. Dalam artikel ini, kita akan mengeksplorasi bagaimana algoritma machine learning membantu dokter mendeteksi penyakit lebih awal dan lebih akurat.</p>
+                            <div class="flex items-center text-sm text-gray-500">
+                                <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=100&q=80"
+                                     alt="Author" class="w-8 h-8 rounded-full mr-2">
+                                <span class="font-medium">Ahmad Wijaya</span>
+                                <span class="mx-2">•</span>
+                                <span><i class="far fa-calendar mr-1"></i> 15 Juni 2023</span>
+                                <span class="mx-2">•</span>
+                                <span><i class="far fa-clock mr-1"></i> 8 min read</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Articles Grid -->
+                <h2 class="text-2xl font-bold mb-6 text-gray-800 border-l-4 border-purple-600 pl-3">Artikel Terbaru</h2>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <!-- Article 1 -->
+                    <article class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                        <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
+                             alt="Blockchain" class="article-image">
+                        <div class="p-5">
+                            <span class="category-badge bg-blue-100 text-blue-800">Blockchain</span>
+                            <h3 class="text-xl font-bold my-2 text-gray-800">Masa Depan Keuangan dengan Teknologi Blockchain</h3>
+                            <p class="text-gray-600 mb-4">Blockchain tidak hanya tentang cryptocurrency, tetapi juga revolusi sistem keuangan global. Teknologi ini menawarkan transparansi, keamanan, dan efisiensi yang belum pernah terjadi sebelumnya.</p>
+                            <div class="flex justify-between items-center text-sm text-gray-500">
+                                <div class="flex items-center">
+                                    <i class="far fa-user mr-1"></i>
+                                    <span>Sarah Chen</span>
+                                </div>
+                                <div class="flex items-center">
+                                    <i class="far fa-calendar mr-1"></i>
+                                    <span>10 Juni 2023</span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Article 2 -->
+                    <article class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                        <img src="https://images.unsplash.com/photo-1531297484001-80022131f5a1?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
+                             alt="Quantum Computing" class="article-image">
+                        <div class="p-5">
+                            <span class="category-badge bg-green-100 text-green-800">Komputasi Kuantum</span>
+                            <h3 class="text-xl font-bold my-2 text-gray-800">Komputasi Kuantum: Teknologi yang Akan Mengubah Segalanya</h3>
+                            <p class="text-gray-600 mb-4">Dengan kecepatan yang luar biasa, komputasi kuantum akan memecahkan masalah yang mustahil bagi komputer klasik. Bagaimana teknologi ini akan mempengaruhi kehidupan kita?</p>
+                            <div class="flex justify-between items-center text-sm text-gray-500">
+                                <div class="flex items-center">
+                                    <i class="far fa-user mr-1"></i>
+                                    <span>Budi Santoso</span>
+                                </div>
+                                <div class="flex items-center">
+                                    <i class="far fa-calendar mr-1"></i>
+                                    <span>5 Juni 2023</span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Article 3 -->
+                    <article class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                        <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
+                             alt="Web Development" class="article-image">
+                        <div class="p-5">
+                            <span class="category-badge bg-yellow-100 text-yellow-800">Web Development</span>
+                            <h3 class="text-xl font-bold my-2 text-gray-800">Trend Framework JavaScript Terpopuler di 2023</h3>
+                            <p class="text-gray-600 mb-4">React, Vue, atau Svelte? Manakah framework JavaScript yang paling layak dipelajari di tahun 2023? Kami membandingkan kelebihan dan kekurangan masing-masing framework.</p>
+                            <div class="flex justify-between items-center text-sm text-gray-500">
+                                <div class="flex items-center">
+                                    <i class="far fa-user mr-1"></i>
+                                    <span>Lisa Darmawan</span>
+                                </div>
+                                <div class="flex items-center">
+                                    <i class="far fa-calendar mr-1"></i>
+                                    <span>1 Juni 2023</span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Article 4 -->
+                    <article class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                        <img src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
+                             alt="Cybersecurity" class="article-image">
+                        <div class="p-5">
+                            <span class="category-badge bg-red-100 text-red-800">Cybersecurity</span>
+                            <h3 class="text-xl font-bold my-2 text-gray-800">10 Ancaman Keamanan Siber Terbesar di Tahun 2023</h3>
+                            <p class="text-gray-600 mb-4">Serangan ransomware, phishing, dan ancaman zero-day terus meningkat. Pelajari cara melindungi diri dan bisnis Anda dari ancaman keamanan siber terbaru.</p>
+                            <div class="flex justify-between items-center text-sm text-gray-500">
+                                <div class="flex items-center">
+                                    <i class="far fa-user mr-1"></i>
+                                    <span>Rizky Pratama</span>
+                                </div>
+                                <div class="flex items-center">
+                                    <i class="far fa-calendar mr-1"></i>
+                                    <span>28 Mei 2023</span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Article 5 -->
+                    <article class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                        <img src="https://images.unsplash.com/photo-1517077304055-6e89abbf09b0?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
+                             alt="Cloud Computing" class="article-image">
+                        <div class="p-5">
+                            <span class="category-badge bg-indigo-100 text-indigo-800">Cloud Computing</span>
+                            <h3 class="text-xl font-bold my-2 text-gray-800">Cloud Native: Masa Depan Pengembangan Aplikasi Modern</h3>
+                            <p class="text-gray-600 mb-4">Arsitektur cloud-native memungkinkan pengembangan aplikasi yang lebih scalable, resilient, dan efisien. Pelajari prinsip-prinsip dan teknologi di balik pendekatan ini.</p>
+                            <div class="flex justify-between items-center text-sm text-gray-500">
+                                <div class="flex items-center">
+                                    <i class="far fa-user mr-1"></i>
+                                    <span>Dewi Anggraini</span>
+                                </div>
+                                <div class="flex items-center">
+                                    <i class="far fa-calendar mr-1"></i>
+                                    <span>25 Mei 2023</span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Article 6 -->
+                    <article class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                        <img src="https://images.unsplash.com/photo-1547658719-da2b51169166?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
+                             alt="IoT" class="article-image">
+                        <div class="p-5">
+                            <span class="category-badge bg-teal-100 text-teal-800">Internet of Things</span>
+                            <h3 class="text-xl font-bold my-2 text-gray-800">IoT dalam Smart City: Mengubah Kota Menjadi Lebih Cerdas</h3>
+                            <p class="text-gray-600 mb-4">Sensor dan perangkat IoT mengumpulkan data untuk mengoptimalkan lalu lintas, pengelolaan energi, dan layanan publik. Bagaimana teknologi ini membentuk kota masa depan?</p>
+                            <div class="flex justify-between items-center text-sm text-gray-500">
+                                <div class="flex items-center">
+                                    <i class="far fa-user mr-1"></i>
+                                    <span>Hendra Gunawan</span>
+                                </div>
+                                <div class="flex items-center">
+                                    <i class="far fa-calendar mr-1"></i>
+                                    <span>20 Mei 2023</span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Pagination -->
+                <div class="flex justify-center mt-8">
+                    <nav class="flex items-center space-x-2">
+                        <a href="#" class="px-3 py-2 rounded-lg bg-purple-600 text-white font-medium">1</a>
+                        <a href="#" class="px-3 py-2 rounded-lg bg-white text-gray-700 hover:bg-gray-100 font-medium">2</a>
+                        <a href="#" class="px-3 py-2 rounded-lg bg-white text-gray-700 hover:bg-gray-100 font-medium">3</a>
+                        <a href="#" class="px-3 py-2 rounded-lg bg-white text-gray-700 hover:bg-gray-100 font-medium">4</a>
+                        <a href="#" class="px-3 py-2 rounded-lg bg-white text-gray-700 hover:bg-gray-100 font-medium">5</a>
+                        <a href="#" class="px-3 py-2 rounded-lg bg-white text-gray-700 hover:bg-gray-100 font-medium">
+                            <i class="fas fa-chevron-right"></i>
+                        </a>
+                    </nav>
+                </div>
+            </div>
+
+            <!-- Sidebar -->
+            <div class="lg:w-1/3">
+                <!-- About Widget -->
+                <div class="bg-white rounded-lg shadow-md p-6 mb-6">
+                    <h3 class="text-xl font-bold mb-4 text-gray-800 border-b pb-2">Tentang TechBlog</h3>
+                    <p class="text-gray-600 mb-4">TechBlog adalah platform berbagi pengetahuan tentang teknologi terkini. Kami menyajikan artikel-artikel mendalam tentang perkembangan terbaru di dunia teknologi.</p>
+                    <div class="flex space-x-3">
+                        <a href="#" class="text-gray-500 hover:text-purple-600">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="text-gray-500 hover:text-purple-600">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="text-gray-500 hover:text-purple-600">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="text-gray-500 hover:text-purple-600">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Categories Widget -->
+                <div class="bg-white rounded-lg shadow-md p-6 mb-6">
+                    <h3 class="text-xl font-bold mb-4 text-gray-800 border-b pb-2">Kategori</h3>
+                    <ul class="space-y-2">
+                        <li>
+                            <a href="#" class="flex justify-between items-center py-2 text-gray-700 hover:text-purple-600">
+                                <span>Kecerdasan Buatan</span>
+                                <span class="bg-gray-200 text-gray-700 text-xs font-medium px-2 py-1 rounded-full">12</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" class="flex justify-between items-center py-2 text-gray-700 hover:text-purple-600">
+                                <span>Web Development</span>
+                                <span class="bg-gray-200 text-gray-700 text-xs font-medium px-2 py-1 rounded-full">8</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" class="flex justify-between items-center py-2 text-gray-700 hover:text-purple-600">
+                                <span>Cybersecurity</span>
+                                <span class="bg-gray-200 text-gray-700 text-xs font-medium px-2 py-1 rounded-full">5</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" class="flex justify-between items-center py-2 text-gray-700 hover:text-purple-600">
+                                <span>Blockchain</span>
+                                <span class="bg-gray-200 text-gray-700 text-xs font-medium px-2 py-1 rounded-full">7</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" class="flex justify-between items-center py-2 text-gray-700 hover:text-purple-600">
+                                <span>Cloud Computing</span>
+                                <span class="bg-gray-200 text-gray-700 text-xs font-medium px-2 py-1 rounded-full">4</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" class="flex justify-between items-center py-2 text-gray-700 hover:text-purple-600">
+                                <span>Internet of Things</span>
+                                <span class="bg-gray-200 text-gray-700 text-xs font-medium px-2 py-1 rounded-full">6</span>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Popular Posts Widget -->
+                <div class="bg-white rounded-lg shadow-md p-6 mb-6">
+                    <h3 class="text-xl font-bold mb-4 text-gray-800 border-b pb-2">Populer</h3>
+                    <div class="space-y-4">
+                        <div class="flex items-start">
+                            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=100&q=80"
+                                 alt="Popular Post" class="w-16 h-16 object-cover rounded-lg mr-3">
+                            <div>
+                                <h4 class="font-semibold text-gray-800 hover:text-purple-600">
+                                    <a href="#">5G: Revolusi Konektivitas dan Dampaknya</a>
+                                </h4>
+                                <div class="flex items-center text-xs text-gray-500 mt-1">
+                                    <span><i class="far fa-eye mr-1"></i> 2.5K</span>
+                                    <span class="mx-2">•</span>
+                                    <span>3 hari lalu</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start">
+                            <img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=100&q=80"
+                                 alt="Popular Post" class="w-16 h-16 object-cover rounded-lg mr-3">
+                            <div>
+                                <h4 class="font-semibold text-gray-800 hover:text-purple-600">
+                                    <a href="#">Python vs JavaScript: Mana yang Terbaik untuk Pemula?</a>
+                                </h4>
+                                <div class="flex items-center text-xs text-gray-500 mt-1">
+                                    <span><i class="far fa-eye mr-1"></i> 1.8K</span>
+                                    <span class="mx-2">•</span>
+                                    <span>5 hari lalu</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start">
+                            <img src="https://images.unsplash.com/photo-1555774698-0b77e0d5fac6?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=100&q=80"
+                                 alt="Popular Post" class="w-16 h-16 object-cover rounded-lg mr-3">
+                            <div>
+                                <h4 class="font-semibold text-gray-800 hover:text-purple-600">
+                                    <a href="#">Metaverse: Masa Depan Internet atau Hanya Hype?</a>
+                                </h4>
+                                <div class="flex items-center text-xs text-gray-500 mt-1">
+                                    <span><i class="far fa-eye mr-1"></i> 3.2K</span>
+                                    <span class="mx-2">•</span>
+                                    <span>1 minggu lalu</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tags Widget -->
+                <div class="bg-white rounded-lg shadow-md p-6">
+                    <h3 class="text-xl font-bold mb-4 text-gray-800 border-b pb-2">Tags</h3>
+                    <div class="flex flex-wrap gap-2">
+                        <a href="#" class="px-3 py-1 bg-gray-200 text-gray-700 rounded-full text-sm hover:bg-purple-600 hover:text-white">AI</a>
+                        <a href="#" class="px-3 py-1 bg-gray-200 text-gray-700 rounded-full text-sm hover:bg-purple-600 hover:text-white">Machine Learning</a>
+                        <a href="#" class="px-3 py-1 bg-gray-200 text-gray-700 rounded-full text-sm hover:bg-purple-600 hover:text-white">JavaScript</a>
+                        <a href="#" class="px-3 py-1 bg-gray-200 text-gray-700 rounded-full text-sm hover:bg-purple-600 hover:text-white">React</a>
+                        <a href="#" class="px-3 py-1 bg-gray-200 text-gray-700 rounded-full text-sm hover:bg-purple-600 hover:text-white">Cybersecurity</a>
+                        <a href="#" class="px-3 py-1 bg-gray-200 text-gray-700 rounded-full text-sm hover:bg-purple-600 hover:text-white">Blockchain</a>
+                        <a href="#" class="px-3 py-1 bg-gray-200 text-gray-700 rounded-full text-sm hover:bg-purple-600 hover:text-white">Cloud</a>
+                        <a href="#" class="px-3 py-1 bg-gray-200 text-gray-700 rounded-full text-sm hover:bg-purple-600 hover:text-white">IoT</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8 mt-12">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center mb-4">
+                        <i class="fas fa-blog text-xl mr-2"></i>
+                        <h3 class="text-xl font-bold">TechBlog</h3>
+                    </div>
+                    <p class="text-gray-400">Platform berbagi pengetahuan tentang teknologi terkini. Menyajikan artikel-artikel mendalam tentang perkembangan terbaru di dunia teknologi.</p>
+                </div>
+
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Tautan Cepat</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Beranda</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Tentang Kami</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Kontak</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Kebijakan Privasi</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Kategori Populer</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Kecerdasan Buatan</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Web Development</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Cybersecurity</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Blockchain</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Kontak</h4>
+                    <ul class="space-y-2">
+                        <li class="flex items-center">
+                            <i class="fas fa-envelope mr-2 text-gray-400"></i>
+                            <span class="text-gray-400">hello@techblog.id</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-phone mr-2 text-gray-400"></i>
+                            <span class="text-gray-400">+62 21 1234 5678</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-map-marker-alt mr-2 text-gray-400"></i>
+                            <span class="text-gray-400">Jakarta, Indonesia</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-700 mt-8 pt-6 text-center text-gray-400">
+                <p>&copy; 2023 TechBlog. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
